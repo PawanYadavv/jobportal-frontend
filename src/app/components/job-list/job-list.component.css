@@ -1,0 +1,35 @@
+/* job-list.component.css */
+.job-list {
+  margin-top: 20px;
+}
+
+.list-group-item {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.list-group-item-heading {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.list-group-item-text {
+  font-size: 16px;
+  color: #666;
+}
+
+.btn-primary {
+  background-color: #337ab7;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #23527c;
+}

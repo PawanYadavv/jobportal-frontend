@@ -1,0 +1,22 @@
+<!-- job-list.component.html -->
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <h2 class="text-center">Job List</h2>
+      <hr>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group">
+        <li class="list-group-item" *ngFor="let job of jobs">
+          <h4 class="list-group-item-heading">{{ job.title }}</h4>
+          <p class="list-group-item-text">{{ job.description }}</p>
+          <p class="list-group-item-text">Location: {{ job.location }}</p>
+          <p class="list-group-item-text">Salary: {{ job.salary }}</p>
+          <button class="btn btn-primary" (click)="viewJobDetails(job)">View Details</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

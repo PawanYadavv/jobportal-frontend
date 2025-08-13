@@ -1,0 +1,10 @@
+<!-- register.component.html -->
+<div class="register">
+  <h2>Register</h2>
+  <form>
+    <input type="text" [(ngModel)]="username" placeholder="Username...">
+    <input type="password" [(ngModel)]="password" placeholder="Password...">
+    <input type="email" [(ngModel)]="email" placeholder="Email...">
+    <button (click)="register()">Register</button>
+  </form>
+</div>
